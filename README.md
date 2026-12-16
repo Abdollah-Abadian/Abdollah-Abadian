@@ -17,6 +17,7 @@ Source-controlled benchmarking and explainability auditing for mental-health-rel
 
 ## Public work
 
+- **MH-Text Classifier Audit** — [GitHub](https://github.com/Abdollah-Abadian/mh-text-classifier-audit) — model-free audit of a text classifier's own predictions: per-source accuracy, silver-vs-gold label gap, and whether explanation agreement signals correctness. Synthetic sample included; evaluation methodology, not diagnosis or screening.
 - **TME-MH Source-Controlled Benchmark** — https://github.com/Abdollah-Abadian/tme-mh-source-controlled-benchmark · Zenodo DOI 10.5281/zenodo.24606701
 - Co-organizer, **PinkRegret at IberLEF 2027** (with IIMAS UNAM, Tec de Monterrey, Universidad de Jaén)
 - HASOC 2026 / FIRE 2026 contributions
